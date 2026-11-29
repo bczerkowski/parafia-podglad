@@ -1193,11 +1193,13 @@
       };
       var gallery = function (w) {
         if (!w.zdjecia || !w.zdjecia.length) return '';
-        return '<div class="news-photos">' + w.zdjecia.map(function (f, fi) {
+        // jedno zdjęcie (np. plakat) – w pełnej szerokości i bez przycinania, z pełnego pliku zamiast miniatury
+        var single = w.zdjecia.length === 1;
+        return '<div class="news-photos' + (single ? ' news-photos--single' : '') + '">' + w.zdjecia.map(function (f, fi) {
           var n = photos.length;
           photos.push({ src: pic(w.katalog, f), cap: w.tytul + ' – zdjęcie ' + (fi + 1) + ' z ' + w.zdjecia.length + (w.foto ? ' (fot. ' + w.foto + ')' : '') });
           return '<button type="button" class="photo" data-i="' + n + '" aria-label="Powiększ: ' + esc(photos[n].cap) + '">' +
-            '<img src="' + esc(pic(w.katalog, f, true)) + '" alt="" loading="lazy" decoding="async"></button>';
+            '<img src="' + esc(pic(w.katalog, f, !single)) + '" alt="" loading="lazy" decoding="async"></button>';
         }).join('') + '</div>' + (w.foto ? '<p class="news-photos__credit">fot. ' + esc(w.foto) + '</p>' : '');
       };
       var card = function (w) {

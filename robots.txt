@@ -1,6 +1,2 @@
 User-agent: *
-Allow: /
-Disallow: /admin/
-Disallow: /tool/
-
-Sitemap: https://swtrojca.pl/sitemap.xml
+Disallow: /
