@@ -568,6 +568,17 @@
       "podpisDnia": "Wspomnienie NMP z Lourdes – Światowy Dzień Chorego"
     },
     {
+      "nazwa": "Św. Teresy Benedykty od Krzyża (Edyty Stein) – patronki Europy (9 sierpnia)",
+      "rodzaj": "stala",
+      "od": "08-09",
+      "do": "08-09",
+      "zdjecie": "",
+      "opis": "",
+      "pozycja": "50% 40%",
+      "podpis": "Św. Teresy Benedykty od Krzyża (Edyty Stein) – patronki Europy, urodzonej we Wrocławiu",
+      "podpisDnia": "Święto św. Teresy Benedykty od Krzyża (Edyty Stein) – patronki Europy, urodzonej we Wrocławiu"
+    },
+    {
       "nazwa": "Narodzenie NMP – MB Siewna (8 września)",
       "rodzaj": "stala",
       "od": "09-08",
@@ -586,8 +597,8 @@
       "zdjecie": "/img/baner/narodzenie-jana-chrzciciela-48ecfd.jpg",
       "opis": "Narodzenie św. Jana Chrzciciela – Zachariasz pisze „Jan jest imię jego”",
       "pozycja": "100% 40%",
-      "podpis": "Narodzenie św. Jana Chrzciciela",
-      "podpisDnia": "Uroczystość Narodzenia św. Jana Chrzciciela"
+      "podpis": "Narodzenie św. Jana Chrzciciela – głównego patrona archidiecezji wrocławskiej i miasta Wrocławia",
+      "podpisDnia": "Uroczystość Narodzenia św. Jana Chrzciciela – głównego patrona archidiecezji wrocławskiej i miasta Wrocławia"
     },
     {
       "nazwa": "Nawiedzenie NMP (31 maja)",
@@ -608,8 +619,8 @@
       "zdjecie": "/img/baner/sw-jadwiga-673766.jpg",
       "opis": "Św. Jadwiga Śląska z modelem kościoła",
       "pozycja": "100% 25%",
-      "podpis": "Św. Jadwigi Śląskiej – patronki Śląska i archidiecezji wrocławskiej",
-      "podpisDnia": "Uroczystość św. Jadwigi Śląskiej – patronki Śląska i archidiecezji wrocławskiej"
+      "podpis": "Św. Jadwigi Śląskiej – patronki Śląska",
+      "podpisDnia": "Uroczystość św. Jadwigi Śląskiej – patronki Śląska"
     },
     {
       "nazwa": "Św. Józefa Robotnika (1 maja)",
@@ -621,6 +632,17 @@
       "pozycja": "100% 30%",
       "podpis": "Św. Józefa Robotnika",
       "podpisDnia": "Wspomnienie św. Józefa Robotnika"
+    },
+    {
+      "nazwa": "Bł. Czesława – patrona Wrocławia (20 lipca)",
+      "rodzaj": "stala",
+      "od": "07-20",
+      "do": "07-20",
+      "zdjecie": "",
+      "opis": "",
+      "pozycja": "50% 40%",
+      "podpis": "Bł. Czesława, prezbitera – patrona Wrocławia",
+      "podpisDnia": "Święto bł. Czesława, prezbitera – patrona Wrocławia"
     },
     {
       "nazwa": "Św. Krzysztofa – patrona kierowców (25 lipca)",

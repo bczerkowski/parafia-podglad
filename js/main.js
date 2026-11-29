@@ -1413,12 +1413,15 @@
       }
       var forced = parseInt(param('swieto'), 10), o = null;
       if (forced > 0) o = okresy[forced - 1];
-      else o = okresy.filter(function (x) { return x.zdjecie && active(x); })[0];
-      if (!o || !o.zdjecie) return;
-      heroBg.style.setProperty('background-image', 'url("' + rel(o.zdjecie) + '")');
-      heroBg.style.setProperty('background-position', o.pozycja || '50% 40%');
-      if (o.opis) heroBg.setAttribute('aria-label', o.opis);
-      heroBg.classList.add('hero__bg--swieto');
+      // okres bez zdjęcia, ale z napisem: zwykłe zdjęcie kościoła + sam napis (grafikę można dodać później w kokpicie)
+      else o = okresy.filter(function (x) { return (x.zdjecie || x.podpisDnia || x.podpis) && active(x); })[0];
+      if (!o) return;
+      if (o.zdjecie) {
+        heroBg.style.setProperty('background-image', 'url("' + rel(o.zdjecie) + '")');
+        heroBg.style.setProperty('background-position', o.pozycja || '50% 40%');
+        if (o.opis) heroBg.setAttribute('aria-label', o.opis);
+        heroBg.classList.add('hero__bg--swieto');
+      }
       // delikatny podpis święta w prawym dolnym rogu banera (krótka nazwa bez dopisków w nawiasie)
       // w sam dzień uroczystości: „Dziś Uroczystość …”; w pozostałe dni okresu: nazwa okresu
       var glowny = mainDay(o), wDzien = glowny && isoDate(glowny) === isoDate(t) && o.podpisDnia;
