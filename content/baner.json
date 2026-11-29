@@ -111,11 +111,11 @@
       "podpisDnia": "Środa Popielcowa – rozpoczynamy Wielki Post"
     },
     {
-      "nazwa": "Wielki Tydzień (od Niedzieli Palmowej do Wielkiej Środy)",
+      "nazwa": "Niedziela Palmowa (Męki Pańskiej)",
       "rodzaj": "wielkanoc",
       "dni": -7,
       "przed": 0,
-      "po": 3,
+      "po": 0,
       "zdjecie": "/img/baner/palmowa-12aa87.jpg",
       "opis": "Chrystus z palmą – Niedziela Palmowa",
       "pozycja": "60% 30%",
@@ -737,18 +737,6 @@
       "pozycja": "62% 18%",
       "podpis": "Pierwsza Sobota Miesiąca – zapraszamy na Nabożeństwo wynagradzające Niepokalanemu Sercu Maryi po Mszy św. o godz. 7:30",
       "podpisDnia": "Pierwsza Sobota Miesiąca – zapraszamy na Nabożeństwo wynagradzające Niepokalanemu Sercu Maryi po Mszy św. o godz. 7:30"
-    },
-    {
-      "nazwa": "Wielki Post (od Środy Popielcowej do soboty przed Niedzielą Palmową)",
-      "rodzaj": "wielkanoc",
-      "dni": -46,
-      "przed": 0,
-      "po": 38,
-      "zdjecie": "/img/baner/popielec-eecc18.jpg",
-      "opis": "Krzyż z popiołu – Środa Popielcowa i Wielki Post",
-      "pozycja": "40% 50%",
-      "podpis": "Wielki Post",
-      "podpisDnia": "Środa Popielcowa – rozpoczynamy Wielki Post"
     }
   ]
 }
