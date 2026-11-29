@@ -369,7 +369,7 @@
   function seasonsAround(today, horizon) {
     var y = today.getFullYear(), list = [];
     var adv = adventStart(y);
-    list.push({ od: addDays(adv, 1), do: new Date(y, 11, 24), t: 'Roraty (Adwent)', h: 'pn–sb o 6:30 i 18:30 (z udziałem dzieci)', e: 'lampion' });
+    list.push({ od: addDays(adv, 1), do: new Date(y, 11, 24), t: 'Roraty (Adwent)', h: 'pn–sb o 6:30, dla dzieci pn–pt o 18:30', e: 'lampion' });
     list.push({ od: new Date(y, 4, 1), do: new Date(y, 4, 31), t: 'Nabożeństwa majowe', h: 'dni powszednie 18:00, niedziele 17:00', e: 'lilia' });
     list.push({ od: new Date(y, 5, 1), do: new Date(y, 5, 30), t: 'Nabożeństwa czerwcowe', h: 'dni powszednie 18:00, niedziele 17:00', e: 'serce' });
     list.push({ od: new Date(y, 9, 1), do: new Date(y, 9, 31), t: 'Różaniec październikowy', h: 'dorośli: dni powszednie 18:00, niedziele 17:00; dzieci: pn–śr 17:00', e: 'rozaniec' });
@@ -608,7 +608,7 @@
     var seasonsOf = function (y) {
       var adv = adventStart(y), e = easter(y);
       return [
-        { od: addDays(adv, 1), do: new Date(y, 11, 24), t: 'Roraty – pn–sb o 6:30 i 18:30 (z udziałem dzieci)' },
+        { od: addDays(adv, 1), do: new Date(y, 11, 24), t: 'Roraty – pn–sb o 6:30, dla dzieci pn–pt o 18:30' },
         { od: addDays(e, -46), do: addDays(e, -3), t: 'Wielki Post – Droga Krzyżowa w piątki (17:00, 18:00, 19:30), Gorzkie Żale w niedziele o 17:00' },
         { od: new Date(y, 4, 1), do: new Date(y, 4, 31), t: 'Nabożeństwa majowe – dni powszednie 18:00, niedziele 17:00' },
         { od: new Date(y, 5, 1), do: new Date(y, 5, 30), t: 'Nabożeństwa czerwcowe – dni powszednie 18:00, niedziele 17:00' },
