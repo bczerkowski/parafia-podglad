@@ -1361,3 +1361,12 @@ html[data-contrast="high"] .mass-card .time.time--next { background: #000; color
 .news-photos--single { display: block; max-width: 640px; margin-left: auto !important; margin-right: auto !important; }
 .news-photos--single .photo { aspect-ratio: auto; display: block; width: 100%; }
 .news-photos--single .photo img { height: auto; object-fit: contain; border-radius: var(--radius-sm, 8px); }
+/* powiększenie zdjęć: zdjęcie zawsze mieści się nad podpisem, podpis zawsze na dole (nie na zdjęciu) */
+.lightbox__stage { inset: 64px 64px 72px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.lightbox__stage img { max-width: 100%; max-height: calc(100vh - 136px); width: auto; height: auto; }
+.lightbox__caption { bottom: 0; padding: 12px 16px 18px; background: rgba(10, 14, 24, .94); z-index: 2; }
+@media (max-width: 600px) {
+  .lightbox__stage { inset: 60px 8px 120px; }
+  .lightbox__stage img { max-height: calc(100vh - 180px); }
+  .lightbox__caption { bottom: 64px; padding: 8px 12px; }
+}
