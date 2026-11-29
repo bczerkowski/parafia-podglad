@@ -1,5 +1,5 @@
 {
-  "_instrukcja": "Zdjęcie w banerze strony głównej na wielkie święta. Napis i cytat w banerze zostają, zmienia się tylko zdjęcie w tle. Gdy terminy się pokrywają, wygrywa okres wyżej na liście. rodzaj: adwent (dni od I niedzieli Adwentu, np. -7 Chrystusa Króla; Boże Narodzenie wyżej na liście kończy Adwent 23.12), stala (od–do w formacie MM-DD, może przechodzić przez Nowy Rok), swietaRodzina (niedziela w oktawie Bożego Narodzenia, a gdy jej nie ma – 30 grudnia), pierwszy (pierwszy piątek/sobota miesiąca: dzienTygodnia 5 = piątek, 6 = sobota) albo wielkanoc (termin liczony co roku od Wielkanocy: dni = przesunięcie względem Niedzieli Zmartwychwstania, np. 42 Wniebowstąpienie, 49 Zesłanie Ducha Św., 56 Trójca Św., 60 Boże Ciało; przed/po = ile dni przed i po). Okres bez zdjęcia jest pomijany. Podgląd na dowolny dzień: dopisz do adresu strony ?swieto=1 (numer okresu z listy). dzienTygodnia (0 = niedziela … 5 = piątek, 6 = sobota) przy okresie od Wielkanocy/Adwentu zawęża go do tego dnia tygodnia (np. piątki Wielkiego Postu).",
+  "_instrukcja": "Zdjęcie w banerze strony głównej na wielkie święta. Napis i cytat w banerze zostają, zmienia się tylko zdjęcie w tle. Gdy terminy się pokrywają, wygrywa okres wyżej na liście. rodzaj: adwent (dni od I niedzieli Adwentu, np. -7 Chrystusa Króla; Boże Narodzenie wyżej na liście kończy Adwent 23.12), stala (od–do w formacie MM-DD, może przechodzić przez Nowy Rok), niedzielaPo (niedziela po dacie „od”, np. Chrzest Pański po 01-06), swietaRodzina (niedziela w oktawie Bożego Narodzenia, a gdy jej nie ma – 30 grudnia), pierwszy (pierwszy piątek/sobota miesiąca: dzienTygodnia 5 = piątek, 6 = sobota) albo wielkanoc (termin liczony co roku od Wielkanocy: dni = przesunięcie względem Niedzieli Zmartwychwstania, np. 42 Wniebowstąpienie, 49 Zesłanie Ducha Św., 56 Trójca Św., 60 Boże Ciało; przed/po = ile dni przed i po). Okres bez zdjęcia jest pomijany. Podgląd na dowolny dzień: dopisz do adresu strony ?swieto=1 (numer okresu z listy). dzienTygodnia (0 = niedziela … 5 = piątek, 6 = sobota) przy okresie od Wielkanocy/Adwentu zawęża go do tego dnia tygodnia (np. piątki Wielkiego Postu).",
   "okresy": [
     {
       "nazwa": "Objawienie Pańskie (Trzech Króli)",
@@ -11,6 +11,16 @@
       "pozycja": "72% 40%",
       "podpis": "Objawienie Pańskie – Święto Trzech Króli",
       "podpisDnia": "Uroczystość Objawienia Pańskiego – Święto Trzech Króli"
+    },
+    {
+      "nazwa": "Chrzest Pański (niedziela po 6 stycznia)",
+      "rodzaj": "niedzielaPo",
+      "od": "01-06",
+      "zdjecie": "/img/baner/chrzest-panski-652a0d.jpg",
+      "opis": "Chrzest Pana Jezusa w Jordanie – mozaika",
+      "pozycja": "100% 30%",
+      "podpis": "Święto Chrztu Pańskiego",
+      "podpisDnia": "Święto Chrztu Pańskiego"
     },
     {
       "nazwa": "Święta Rodzina (niedziela w oktawie Bożego Narodzenia, a gdy jej nie ma – 30 grudnia)",
@@ -42,6 +52,17 @@
       "pozycja": "75% 45%",
       "podpis": "Wigilia Bożego Narodzenia – zapraszamy na Pasterkę o 22:00 (dla rodzin z dziećmi) i o 24:00",
       "podpisDnia": "Wigilia Bożego Narodzenia – zapraszamy na Pasterkę o 22:00 (dla rodzin z dziećmi) i o 24:00"
+    },
+    {
+      "nazwa": "Świętej Bożej Rodzicielki Maryi (1 stycznia)",
+      "rodzaj": "stala",
+      "od": "01-01",
+      "do": "01-01",
+      "zdjecie": "/img/baner/boza-rodzicielka-48bf0c.jpg",
+      "opis": "Maryja Boża Rodzicielka w obłokach wśród aniołów",
+      "pozycja": "100% 30%",
+      "podpis": "Uroczystość Świętej Bożej Rodzicielki Maryi",
+      "podpisDnia": "Uroczystość Świętej Bożej Rodzicielki Maryi"
     },
     {
       "nazwa": "Boże Narodzenie (od 25 grudnia do 5 stycznia)",
@@ -76,6 +97,18 @@
       "pozycja": "60% 20%",
       "podpis": "Uroczystość św. Józefa",
       "podpisDnia": "Uroczystość św. Józefa, Oblubieńca NMP"
+    },
+    {
+      "nazwa": "Środa Popielcowa (sam dzień)",
+      "rodzaj": "wielkanoc",
+      "dni": -46,
+      "przed": 0,
+      "po": 0,
+      "zdjecie": "/img/baner/popielec-eecc18.jpg",
+      "opis": "Krzyż z popiołu – Środa Popielcowa i Wielki Post",
+      "pozycja": "40% 50%",
+      "podpis": "Środa Popielcowa – rozpoczynamy Wielki Post",
+      "podpisDnia": "Środa Popielcowa – rozpoczynamy Wielki Post"
     },
     {
       "nazwa": "Wielki Tydzień (od Niedzieli Palmowej do Wielkiej Środy)",
@@ -207,6 +240,18 @@
       "pozycja": "52% 25%",
       "podpis": "Zesłanie Ducha Świętego",
       "podpisDnia": "Uroczystość Zesłania Ducha Świętego"
+    },
+    {
+      "nazwa": "NMP Matki Kościoła (poniedziałek po Zesłaniu Ducha Świętego)",
+      "rodzaj": "wielkanoc",
+      "dni": 50,
+      "przed": 0,
+      "po": 0,
+      "zdjecie": "/img/baner/nmp-matki-kosciola-28efcf.jpg",
+      "opis": "Maryja tuli Dzieciątko, wokół gołębice – Matka Kościoła",
+      "pozycja": "100% 35%",
+      "podpis": "Święto Najświętszej Maryi Panny, Matki Kościoła",
+      "podpisDnia": "Święto Najświętszej Maryi Panny, Matki Kościoła"
     },
     {
       "nazwa": "Jezusa Chrystusa, Najwyższego i Wiecznego Kapłana (czwartek po Zesłaniu Ducha Świętego)",
@@ -477,6 +522,138 @@
       "pozycja": "100% 25%",
       "podpis": "Św. Faustyny Kowalskiej, dziewicy",
       "podpisDnia": "Wspomnienie św. Faustyny Kowalskiej, dziewicy"
+    },
+    {
+      "nazwa": "MB Fatimska (13 maja)",
+      "rodzaj": "stala",
+      "od": "05-13",
+      "do": "05-13",
+      "zdjecie": "/img/baner/mb-fatimska-de020b.jpg",
+      "opis": "Figura Matki Bożej Fatimskiej wśród białych kwiatów, w tle sanktuarium w Fatimie",
+      "pozycja": "85% 30%",
+      "podpis": "Wspomnienie Najświętszej Maryi Panny Fatimskiej",
+      "podpisDnia": "Wspomnienie NMP Fatimskiej – zapraszamy na nabożeństwo fatimskie"
+    },
+    {
+      "nazwa": "NMP Nieustającej Pomocy (27 czerwca)",
+      "rodzaj": "stala",
+      "od": "06-27",
+      "do": "06-27",
+      "zdjecie": "/img/baner/mb-nieustajacej-pomocy-fe1824.jpg",
+      "opis": "Ikona Matki Bożej Nieustającej Pomocy",
+      "pozycja": "100% 25%",
+      "podpis": "Najświętsza Maryja Panna Nieustającej Pomocy",
+      "podpisDnia": "Wspomnienie Najświętszej Maryi Panny Nieustającej Pomocy"
+    },
+    {
+      "nazwa": "NMP z Góry Karmel – MB Szkaplerzna (16 lipca)",
+      "rodzaj": "stala",
+      "od": "07-16",
+      "do": "07-16",
+      "zdjecie": "/img/baner/mb-szkaplerzna-3f5293.jpg",
+      "opis": "Matka Boża z Góry Karmel ze szkaplerzem wśród aniołów i świętych karmelitańskich",
+      "pozycja": "100% 30%",
+      "podpis": "Najświętsza Maryja Panna z Góry Karmel",
+      "podpisDnia": "Wspomnienie Najświętszej Maryi Panny z Góry Karmel (Matki Bożej Szkaplerznej)"
+    },
+    {
+      "nazwa": "NMP z Lourdes – Światowy Dzień Chorego (11 lutego)",
+      "rodzaj": "stala",
+      "od": "02-11",
+      "do": "02-11",
+      "zdjecie": "/img/baner/mb-lourdes-1cd2c3.jpg",
+      "opis": "Objawienie Matki Bożej w grocie w Lourdes, modląca się św. Bernadetta",
+      "pozycja": "80% 40%",
+      "podpis": "Najświętsza Maryja Panna z Lourdes – Światowy Dzień Chorego",
+      "podpisDnia": "Wspomnienie NMP z Lourdes – Światowy Dzień Chorego"
+    },
+    {
+      "nazwa": "Narodzenie NMP – MB Siewna (8 września)",
+      "rodzaj": "stala",
+      "od": "09-08",
+      "do": "09-08",
+      "zdjecie": "/img/baner/narodzenie-nmp-07b116.jpg",
+      "opis": "Narodzenie Najświętszej Maryi Panny – św. Anna i św. Joachim z Dzieciątkiem Maryją",
+      "pozycja": "100% 40%",
+      "podpis": "Narodzenie Najświętszej Maryi Panny (Matki Bożej Siewnej)",
+      "podpisDnia": "Święto Narodzenia Najświętszej Maryi Panny (Matki Bożej Siewnej)"
+    },
+    {
+      "nazwa": "Narodzenie św. Jana Chrzciciela (24 czerwca)",
+      "rodzaj": "stala",
+      "od": "06-24",
+      "do": "06-24",
+      "zdjecie": "/img/baner/narodzenie-jana-chrzciciela-48ecfd.jpg",
+      "opis": "Narodzenie św. Jana Chrzciciela – Zachariasz pisze „Jan jest imię jego”",
+      "pozycja": "100% 40%",
+      "podpis": "Narodzenie św. Jana Chrzciciela",
+      "podpisDnia": "Uroczystość Narodzenia św. Jana Chrzciciela"
+    },
+    {
+      "nazwa": "Nawiedzenie NMP (31 maja)",
+      "rodzaj": "stala",
+      "od": "05-31",
+      "do": "05-31",
+      "zdjecie": "/img/baner/nawiedzenie-nmp-e17a51.jpg",
+      "opis": "Nawiedzenie – spotkanie Maryi i św. Elżbiety",
+      "pozycja": "100% 30%",
+      "podpis": "Nawiedzenie Najświętszej Maryi Panny",
+      "podpisDnia": "Święto Nawiedzenia Najświętszej Maryi Panny"
+    },
+    {
+      "nazwa": "Św. Jadwigi Śląskiej – patronki Śląska (16 października)",
+      "rodzaj": "stala",
+      "od": "10-16",
+      "do": "10-16",
+      "zdjecie": "/img/baner/sw-jadwiga-673766.jpg",
+      "opis": "Św. Jadwiga Śląska z modelem kościoła",
+      "pozycja": "100% 25%",
+      "podpis": "Św. Jadwigi Śląskiej – patronki Śląska i archidiecezji wrocławskiej",
+      "podpisDnia": "Uroczystość św. Jadwigi Śląskiej – patronki Śląska i archidiecezji wrocławskiej"
+    },
+    {
+      "nazwa": "Św. Józefa Robotnika (1 maja)",
+      "rodzaj": "stala",
+      "od": "05-01",
+      "do": "05-01",
+      "zdjecie": "/img/baner/sw-jozef-robotnik-784b6d.jpg",
+      "opis": "Św. Józef w warsztacie z Maryją i Jezusem",
+      "pozycja": "100% 30%",
+      "podpis": "Św. Józefa Robotnika",
+      "podpisDnia": "Wspomnienie św. Józefa Robotnika"
+    },
+    {
+      "nazwa": "Św. Krzysztofa – patrona kierowców (25 lipca)",
+      "rodzaj": "stala",
+      "od": "07-25",
+      "do": "07-25",
+      "zdjecie": "/img/baner/sw-krzysztof-3f98b2.jpg",
+      "opis": "Św. Krzysztof przenosi Dzieciątko Jezus przez wzburzone wody",
+      "pozycja": "100% 30%",
+      "podpis": "Św. Krzysztofa – patrona kierowców i podróżnych",
+      "podpisDnia": "Wspomnienie św. Krzysztofa – patrona kierowców i podróżnych"
+    },
+    {
+      "nazwa": "Św. Mikołaja (6 grudnia)",
+      "rodzaj": "stala",
+      "od": "12-06",
+      "do": "12-06",
+      "zdjecie": "/img/baner/sw-mikolaj-617a93.jpg",
+      "opis": "Św. Mikołaj, biskup, z księgą",
+      "pozycja": "100% 25%",
+      "podpis": "Św. Mikołaja, biskupa",
+      "podpisDnia": "Wspomnienie św. Mikołaja, biskupa"
+    },
+    {
+      "nazwa": "Świętych Apostołów Piotra i Pawła (29 czerwca)",
+      "rodzaj": "stala",
+      "od": "06-29",
+      "do": "06-29",
+      "zdjecie": "/img/baner/piotr-i-pawel-ec93a2.jpg",
+      "opis": "Figury świętych Piotra i Pawła przed Bazyliką św. Piotra w Rzymie",
+      "pozycja": "100% 40%",
+      "podpis": "Świętych Apostołów Piotra i Pawła",
+      "podpisDnia": "Uroczystość Świętych Apostołów Piotra i Pawła"
     },
     {
       "nazwa": "Chrystusa Króla Wszechświata (ostatnia niedziela roku liturgicznego)",
