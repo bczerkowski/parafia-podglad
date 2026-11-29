@@ -572,11 +572,11 @@
       "rodzaj": "stala",
       "od": "08-09",
       "do": "08-09",
-      "zdjecie": "",
-      "opis": "",
-      "pozycja": "50% 40%",
-      "podpis": "Św. Teresy Benedykty od Krzyża (Edyty Stein) – patronki Europy, urodzonej we Wrocławiu",
-      "podpisDnia": "Święto św. Teresy Benedykty od Krzyża (Edyty Stein) – patronki Europy, urodzonej we Wrocławiu"
+      "zdjecie": "/img/baner/sw-edyta-stein-f8b4a3.jpg",
+      "opis": "Św. Teresa Benedykta od Krzyża (Edyta Stein) w habicie karmelitańskim, obok krzyż i lilie",
+      "pozycja": "100% 30%",
+      "podpis": "Św. Teresy Benedykty od Krzyża (Edyty Stein) – urodzonej we Wrocławiu karmelitanki i patronki Europy",
+      "podpisDnia": "Święto św. Teresy Benedykty od Krzyża (Edyty Stein) – urodzonej we Wrocławiu karmelitanki i patronki Europy"
     },
     {
       "nazwa": "Narodzenie NMP – MB Siewna (8 września)",
@@ -638,9 +638,9 @@
       "rodzaj": "stala",
       "od": "07-20",
       "do": "07-20",
-      "zdjecie": "",
-      "opis": "",
-      "pozycja": "50% 40%",
+      "zdjecie": "/img/baner/bl-czeslaw-37ce8d.jpg",
+      "opis": "Bł. Czesław modli się w obronie Wrocławia przed najazdem Tatarów – obraz",
+      "pozycja": "100% 40%",
       "podpis": "Bł. Czesława, prezbitera – patrona Wrocławia",
       "podpisDnia": "Święto bł. Czesława, prezbitera – patrona Wrocławia"
     },
