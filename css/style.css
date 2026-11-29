@@ -1358,6 +1358,6 @@ html[data-contrast="high"] .mass-card .time.time--next { background: #000; color
   }
 }
 /* aktualność z jednym zdjęciem / plakatem – pełna szerokość, bez przycinania */
-.news-photos--single { display: block; max-width: 640px; }
+.news-photos--single { display: block; max-width: 640px; margin-left: auto !important; margin-right: auto !important; }
 .news-photos--single .photo { aspect-ratio: auto; display: block; width: 100%; }
 .news-photos--single .photo img { height: auto; object-fit: contain; border-radius: var(--radius-sm, 8px); }
