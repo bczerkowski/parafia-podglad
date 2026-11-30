@@ -1370,3 +1370,5 @@ html[data-contrast="high"] .mass-card .time.time--next { background: #000; color
   .lightbox__stage img { max-height: calc(100vh - 180px); }
   .lightbox__caption { bottom: 64px; padding: 8px 12px; }
 }
+/* drugi wiersz napisu banera: pierwszy piątek / pierwsza sobota przy innym święcie */
+.hero__swieto-dopisek { display: block; margin-top: 4px; font-size: .92em; }

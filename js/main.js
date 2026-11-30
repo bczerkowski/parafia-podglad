@@ -1427,10 +1427,19 @@
       var glowny = mainDay(o), wDzien = glowny && isoDate(glowny) === isoDate(t) && o.podpisDnia;
       var podpis = wDzien ? 'Dziś ' + o.podpisDnia
         : (o.podpis || String(o.nazwa || '').replace(/\s*\(.*\)\s*$/, '').replace(/\s+–\s+pierwszy.*$/i, ''));
-      if (podpis) {
+      // pierwszy piątek / pierwsza sobota zawsze wspominane – także gdy baner ma inne święto (np. Roraty)
+      var pierwszy = o.rodzaj === 'pierwszy' ? null : okresy.filter(function (x) { return x.rodzaj === 'pierwszy' && active(x); })[0];
+      var dopisek = pierwszy ? (pierwszy.podpisDnia || pierwszy.podpis || '') : '';
+      if (podpis || dopisek) {
         var cap = document.createElement('p');
         cap.className = 'hero__swieto';
-        cap.textContent = podpis;
+        cap.textContent = podpis || ('Dziś ' + dopisek);
+        if (podpis && dopisek) {
+          var extra = document.createElement('span');
+          extra.className = 'hero__swieto-dopisek';
+          extra.textContent = 'Dziś także ' + dopisek;
+          cap.appendChild(extra);
+        }
         heroBg.parentNode.appendChild(cap);
       }
     });
