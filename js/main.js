@@ -598,7 +598,7 @@
     var groupsOn = function (d) {
       var out = [], dow = d.getDay(), dom = d.getDate();
       if (dow === 4) out.push({ t: 'Wspólnota Młodzieżowa Phileō', h: 'godz. 19:15', href: 'wspolnoty.html#mlodziez' });
-      if (dow === 3) out.push({ t: 'Schola młodzieżowa Cordis – próba', h: 'godz. 19:00, salka parafialna', href: 'wspolnoty.html#cordis' });
+      if (dow === 3) out.push({ t: 'Zespół Cordis – próba', h: 'godz. 19:00, salka parafialna', href: 'wspolnoty.html#cordis' });
       if (dom <= 7 && dow === 4) out.push({ t: 'Stowarzyszenie Krwi Chrystusa', h: 'godz. 17:00, dolny kościół', href: 'wspolnoty.html#krew' });
       if (dom <= 7 && dow === 5) out.push({ t: 'Straż Honorowa NSPJ – czuwanie i adoracja', h: 'godz. 17:00', href: 'wspolnoty.html#straz' });
       if (dom === 18) out.push({ t: 'Apostolat z Szensztatu – Msza święta', h: 'godzina w ogłoszeniach', href: 'wspolnoty.html#szensztat' });
